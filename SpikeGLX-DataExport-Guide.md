@@ -1,0 +1,1 @@
+Electrophysiology data can be recorded from Neuropixels by SpikeGLX. Essentially voltage traces would be amplified, filtered, digitized and saved in binary files. SpikeGLX saves two filtered streams, one for spikes and the other for local filed potential
