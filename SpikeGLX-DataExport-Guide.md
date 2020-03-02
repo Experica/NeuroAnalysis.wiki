@@ -1,1 +1,5 @@
-Electrophysiology data can be recorded from Neuropixels by SpikeGLX. Essentially voltage traces would be amplified, filtered, digitized and saved in binary files. SpikeGLX saves two filtered streams, one for spikes and the other for local filed potential
+Electrophysiology data can be recorded from Neuropixels by SpikeGLX. Essentially voltage traces would be amplified, filtered, digitized and saved in binary files. SpikeGLX saves two filtered data streams, one for spikes and the other for local filed potentials. Each stream will be saved in one binary file with an accompany meta file.
+
+Usually, the experimental data will be saved in a separate file. For example, the **Experica** **Command** will save all experiment related data in a Yaml file. In **DataExport**, choosing Yaml files and SpikeGLX format will collect all data from Yaml file and corresponding binary and meta files.
+
+DataExport also performs data cleaning, tagging and preprocessing, so that all the relevant information has been well organized for further data analysis. The customizable metadata are also collected and inserted in a metadata table where it usually located at the root directory for exported data.
