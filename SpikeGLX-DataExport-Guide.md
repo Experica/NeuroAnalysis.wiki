@@ -6,4 +6,4 @@ DataExport also performs data cleaning, tagging and preprocessing, so that all t
 
 ## Tagging bad channels
 Deficiency of some electrodes would generate invalid data, tagging these channels would be helpful for data cleaning and preprocessing. The bad channels can be examined and its IDs saved in a `NeuropixelProbeInfo.yaml` file which will be looked for in the exporting process. Note that channel badness may be different for AP and LF streams.
-![](C:\Users\Alex\Desktop\SpikeGLX AP bad channels.png)
+![](images\SpikeGLX AP bad channels.png) ![](images\SpikeGLX LF bad channels.png)
