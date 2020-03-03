@@ -8,3 +8,6 @@ DataExport also performs data cleaning and preprocessing, so that all the releva
 Deficiency of some electrodes would generate invalid data, finding these channels would be helpful for data cleaning and preprocessing. The bad channels can be examined and its IDs saved in a `NeuropixelProbeInfo.yaml` file which will be looked for in the exporting process. Note that channel badness may be different for AP and LF streams.
 
 ![](images/SpikeGLX_bad_channels.png)
+
+## Spike Sorting
+Spikes can be extracted when exporting, and for all the experimental tests from a stable probe site, spiking unit ids would be better assigned consistently. For Kilosort2, it could only be achieved by concatenate binary files in timely order to one file, do spike sorting on it, and split spikes back to each tests. In DataExport, select multiple tests and enable `concat` will do all the steps described above. Sorting result will also saved in a folder for Phy manual checking. Remember to also check the Neuropixels channel map file to match the probe used.
