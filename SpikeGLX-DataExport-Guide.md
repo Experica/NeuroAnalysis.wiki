@@ -9,3 +9,7 @@ Deficiency of some electrodes would generate invalid data, tagging these channel
 |                                          |                                          |
 |:----------------------------------------:|:----------------------------------------:|
 | ![](images/SpikeGLX_AP_bad_channels.png) | ![](images/SpikeGLX_LF_bad_channels.png) |
+
+![](images/SpikeGLX_AP_bad_channels.png)
+
+![](images/SpikeGLX_LF_bad_channels.png)
