@@ -5,7 +5,7 @@ Usually, the experimental data will be saved in a separate file. For example, th
 DataExport also performs data cleaning and preprocessing, so that all the relevant information has been well organized for further data analysis. The customizable metadata are also collected and inserted in a metadata table where it usually located at the root directory for exported data.
 
 ## Checking bad channels
-Deficiency of some electrodes would generate invalid data, finding these channels would be helpful for data cleaning and preprocessing. The bad channels can be examined and its IDs saved in a `NeuropixelsProbeInfo.yaml` file which will be looked for in the exporting process. Note that channel badness may be different for AP and LF streams.
+Deficiency of some electrodes would generate invalid data, finding these channels would be helpful for data cleaning and preprocessing. The bad channels can be examined and its IDs saved in a `NeuropixelsProbeInfo.yaml` file which will be looked for in the exporting process. Note that channel badness may be different for AP and LF streams, e.g. electrodes out of brain tissues may not be considered bad for local field potentials, but may introduce noise or false signal for spike sorting.
 
 ![](images/SpikeGLX_bad_channels.png)
 
